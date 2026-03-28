@@ -1,0 +1,21 @@
+{
+  "manifest_version": 2,
+  "name": "A cute newtab :3",
+  "version": "3.0",
+  "description": "some relax",
+  "icons": {
+    "16": "static/images/kitty_16x16.png",
+    "32": "static/images/kitty_32x32.png",
+    "48": "static/images/kitty_48x48.png",
+    "96": "static/images/kitty_96x96.png"
+  },
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  },
+  "web_accessible_resources": [
+    "scripts/*",
+    "static/fonts/*",
+    "static/images/*",
+    "static/styles/*"
+  ]
+}
